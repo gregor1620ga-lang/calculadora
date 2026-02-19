@@ -21,7 +21,7 @@ def correr_programa() -> None:
     continuar = "s"  # ← Aquí definimos la variable antes del while
 
     while continuar.lower() == "s":  # ← Bucle que repite la calculadora
-        print("\nCalculadora yonaikel.py🐍")
+        print("\nCalculadora yonaikell.py🐍")
         # Mostrar opciones al usuario
         print("Elige una operación:")
         print("1. Sumar")
